@@ -1,5 +1,5 @@
 # **從理論到實作的機器學習攻略**
-# **Machine Learning V3**  
+# **Machine Learning V4**  
 ![GitHub release](https://img.shields.io/badge/作者-蔡佳祐、鄭佳炘、陳政宏、林靖捷-green)
 ![GitHub release](https://img.shields.io/badge/Languages-Python-blue)  
 
@@ -18,14 +18,14 @@
 
 ![GitHub release](https://img.shields.io/badge/Email_1-joyous666ai@gmail.com-blue?logo=gmail)
 
-## 本書範例使用方法
+## 🔥 本書範例使用方法
 本書附有多項機器學習演算法實際案例與基礎範例，執行程式碼都放在code資料夾內。  
 建議使用google colab直接匯入本.ipynb檔案進行練習。  
 若是要使用本機環境練習開發，可參考本書後面開發環境章節。
 
 ![書籍封面](./封面.png)
 
-## 詳細資料
+## ℹ️ 詳細資料
 出版社：全華圖書  
 出版日期：2025/04/18    
 語言：繁體中文    
