@@ -44,19 +44,19 @@ ISBN：9786264012850
 1-4 機器學習步驟        
 
 第二章 監督式學習       
-2-1 線性回歸 Linear Regression            
-2-2 支援向量機 Support Vector Machine           
-2-3 單純貝氏分類器 Naïve Bayes Classifier       
-2-4 決策樹Decision Tree       
-2-5 隨機森林 Random Forest          
-2-6 神經網路 Neural Network         
-2-7 近鄰演算法 K-Nearest Neighbors        
+2-1 [▶ 線性回歸 Linear Regression](https://youtube.com/shorts/cklir4H9LYY)            
+2-2 [▶ 支援向量機 Support Vector Machine](https://youtube.com/shorts/LgMLGe73n9k)           
+2-3 [▶ 單純貝氏分類器 Naïve Bayes Classifier](https://youtube.com/shorts/cHWvXkBp33E)       
+2-4 [▶ 決策樹Decision Tree](https://youtube.com/shorts/bfM4LrQPrMw)       
+2-5 [▶ 隨機森林 Random Forest](https://youtube.com/shorts/CLX2Gm3sjJI)          
+2-6 [▶ 神經網路 Neural Network](https://youtube.com/shorts/yF-g9DtHwks)         
+2-7 [▶ 近鄰演算法 K-Nearest Neighbors](https://youtube.com/shorts/VEuEtYVa85o)        
 
 第三章 非監督式學習           
-3-1 主成分分析 Principal Components Analysis          
-3-2 非負矩陣 Non-negative Matrix Factorization        
-3-3 平均分群演算法 K-means          
-3-4 高斯混合分布 Gaussian Mixture Models        
+3-1 [▶ 主成分分析 Principal Components Analysis](https://youtube.com/shorts/CXMnBubpLQI)          
+3-2 [▶ 非負矩陣 Non-negative Matrix Factorization](https://youtube.com/shorts/hXIrdYF0K0k)        
+3-3 [▶ 平均分群演算法 K-means](https://youtube.com/shorts/OEBHNKTeWl4)          
+3-4 [▶ 高斯混合分布 Gaussian Mixture Models](https://youtube.com/shorts/T47EPPEAB1s)        
 
 第四章 評估方法與訓練技巧           
 4-1 分類問題評估        
